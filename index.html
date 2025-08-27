@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Verificação de Idade</title>
+</head>
+
+<body>
+    <form action="./pages/idade.php" method="get">
+        <h1>Informe seus dados</h1>
+        <div>
+            <label for="nome">Digite seu nome:</label>
+            <input type="text" name="nome" id="nome" required>
+        </div>
+        <div>
+            <label for="idade">Digite sua idade:</label>
+            <input type="number" name="idade" id="idade" required>
+        </div>
+
+        <input type="submit" value="Verificar idade" id="submit">
+    </form>
+</body>
+
+</html>
